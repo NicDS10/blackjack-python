@@ -1,2 +1,0 @@
-# blackjack-final-python
-As promised, after finishing the video, here is the final project, in which I've tried to put everything I've learnt to make it the cleanest and most understandable I can. In this project I've recreated my first serious Python project in OOP, while keeping all the functionalities but making it a lot better, without all the strange tricks I've used the last time. I hope you can enjoy this project.
